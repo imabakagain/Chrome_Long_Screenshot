@@ -1,0 +1,2 @@
+# Chrome_Long_Screenshot
+可以截取长图的免费Chrome插件

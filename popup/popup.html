@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>长图截取工具</title>
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <h2>📸 长图截取工具</h2>
+      <p>选择区域并截取滚动长图</p>
+    </div>
+    
+    <div class="content">
+      <div class="action-section">
+        <button id="startSelection" class="primary-btn">
+          <span class="icon">🎯</span>
+          开始选择区域
+        </button>
+        
+        <div class="instructions">
+          <div class="step">
+            <span class="step-number">1</span>
+            <span class="step-text">点击"开始选择区域"按钮</span>
+          </div>
+          <div class="step">
+            <span class="step-number">2</span>
+            <span class="step-text">在页面上拖拽选择截图区域</span>
+          </div>
+          <div class="step">
+            <span class="step-number">3</span>
+            <span class="step-text">调整区域高度（可拖拽上下边缘）</span>
+          </div>
+          <div class="step">
+            <span class="step-number">4</span>
+            <span class="step-text">点击"开始截图"完成长图截取</span>
+          </div>
+          <div class="step">
+            <span class="step-number">💡</span>
+            <span class="step-text">截图过程中按ESC键可取消</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tips-section">
+        <div class="tip">
+          <span class="tip-icon">💡</span>
+          <span class="tip-text">支持超长页面的自动滚动截取</span>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">📱</span>
+          <span class="tip-text">截图将自动保存为PNG格式</span>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">🎨</span>
+          <span class="tip-text">可精确选择任意区域进行截取</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="version">v1.0</div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
